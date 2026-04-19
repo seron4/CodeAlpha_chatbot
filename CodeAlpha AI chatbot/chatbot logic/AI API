@@ -1,0 +1,12 @@
+from openai import OpenAI
+
+client = OpenAI(api_key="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")
+
+def get_ai_response(msg):
+    response = client.chat.completions.create(
+        model="gpt-3.5-turbo",
+        messages=[
+            {"role": "user", "content": msg}
+        ]
+    )
+    return response.choices[0].message.content

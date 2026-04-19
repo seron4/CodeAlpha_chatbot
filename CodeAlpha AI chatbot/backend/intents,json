@@ -1,0 +1,18 @@
+{
+    "intents": [{
+            "tag": "greeting",
+            "patterns": ["hi", "hello", "hey"],
+            "responses": ["Hello! How can I help you?", "Hi there!"]
+        },
+        {
+            "tag": "product",
+            "patterns": ["what do you sell", "products"],
+            "responses": ["We sell electronics and accessories."]
+        },
+        {
+            "tag": "contact",
+            "patterns": ["contact", "phone number"],
+            "responses": ["You can reach us at 9876543210."]
+        }
+    ]
+}
